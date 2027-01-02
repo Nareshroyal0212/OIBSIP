@@ -1,0 +1,86 @@
+====================================================
+              WELCOME TO OASIS BANK ATM             
+====================================================
+Demo Accounts (ID / PIN): 1001/1234 | 1002/5678 | 1003/4321
+
+Enter User ID: Enter PIN: 
+Welcome, Naresh Reddy! (Account ID: 1001)
+
+----------------------------------------------------
+Account: Naresh Reddy (1001) | Balance: Rs. 25000.00
+----------------------------------------------------
+1. Transaction History
+2. Withdraw
+3. Deposit
+4. Transfer
+5. Quit
+Select an option (1-5): 
+--- Transaction History ---
+No transactions recorded in this session yet.
+
+----------------------------------------------------
+Account: Naresh Reddy (1001) | Balance: Rs. 25000.00
+----------------------------------------------------
+1. Transaction History
+2. Withdraw
+3. Deposit
+4. Transfer
+5. Quit
+Select an option (1-5): Enter deposit amount: Rs. Deposit successful! Added Rs. 5000.00 | New balance: Rs. 30000.00
+
+----------------------------------------------------
+Account: Naresh Reddy (1001) | Balance: Rs. 30000.00
+----------------------------------------------------
+1. Transaction History
+2. Withdraw
+3. Deposit
+4. Transfer
+5. Quit
+Select an option (1-5): Enter withdrawal amount: Rs. Withdrawal successful! Dispensed Rs. 2000.00 | New balance: Rs. 28000.00
+
+----------------------------------------------------
+Account: Naresh Reddy (1001) | Balance: Rs. 28000.00
+----------------------------------------------------
+1. Transaction History
+2. Withdraw
+3. Deposit
+4. Transfer
+5. Quit
+Select an option (1-5): Enter withdrawal amount: Rs. Insufficient Funds. Available balance: Rs. 28000.00
+
+----------------------------------------------------
+Account: Naresh Reddy (1001) | Balance: Rs. 28000.00
+----------------------------------------------------
+1. Transaction History
+2. Withdraw
+3. Deposit
+4. Transfer
+5. Quit
+Select an option (1-5): Enter recipient Account ID: Enter transfer amount: Rs. Transfer successful! Sent Rs. 3500.00 to Ananya Verma (1002). New balance: Rs. 24500.00
+
+----------------------------------------------------
+Account: Naresh Reddy (1001) | Balance: Rs. 24500.00
+----------------------------------------------------
+1. Transaction History
+2. Withdraw
+3. Deposit
+4. Transfer
+5. Quit
+Select an option (1-5): 
+--- Transaction History ---
+Timestamp           | Type          |     Amount |      Balance | Details
+------------------------------------------------------------------------------------
+2027-01-02 09:06:04 | DEPOSIT       |    5000.00 |     30000.00 | Cash deposit
+2027-01-02 09:06:04 | WITHDRAW      |    2000.00 |     28000.00 | ATM cash withdrawal
+2027-01-02 09:06:04 | TRANSFER OUT  |    3500.00 |     24500.00 | To account 1002
+
+----------------------------------------------------
+Account: Naresh Reddy (1001) | Balance: Rs. 24500.00
+----------------------------------------------------
+1. Transaction History
+2. Withdraw
+3. Deposit
+4. Transfer
+5. Quit
+Select an option (1-5): 
+Thank you for banking with Oasis Bank ATM. Goodbye!
